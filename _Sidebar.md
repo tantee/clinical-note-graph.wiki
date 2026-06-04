@@ -7,6 +7,10 @@
 - [[Config|Config]]
 - [[Debug|Debug]]
 
+## Research
+
+- [[Scientific paper|Scientific-Paper]]
+
 ## Repo
 
 - [Source on GitHub](https://github.com/tantee/clinical-note-graph)
